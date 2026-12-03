@@ -67,7 +67,7 @@
                     </a>
 
                     <a class="enlace-guia"
-                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/Gu%C3%ADa_Entorno_Explotaci%C3%B3n_YRM.md"
+                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/Guía_Entorno_Explotación_YRM.md"
                        target="_blank"
                        rel="noopener noreferrer">
                         Consultar guía del entorno de explotación
@@ -96,7 +96,7 @@
                     <h4>Control de versiones</h4>
 
                     <a class="enlace-guia"
-                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/gu%C3%ADa_git-github.md"
+                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/guía_git-github_YRM.md"
                        target="_blank"
                        rel="noopener noreferrer">
                         Consultar guía de Git y GitHub
