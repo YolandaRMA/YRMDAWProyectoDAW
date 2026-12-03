@@ -59,7 +59,7 @@
                     </p>
 
                     <a class="enlace-guia"
-                       href=""
+                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/Guia_ServidorDesarollo_YRM.md"
                        target="_blank"
                        rel="noopener noreferrer">
                         Consultar guía del servidor de desarrollo
@@ -67,7 +67,7 @@
                     </a>
 
                     <a class="enlace-guia"
-                       href=""
+                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/Gu%C3%ADa_Entorno_Explotaci%C3%B3n_YRM.md"
                        target="_blank"
                        rel="noopener noreferrer">
                         Consultar guía del entorno de explotación
