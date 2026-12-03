@@ -21,16 +21,9 @@ En esta guía se recoge el procedimiento seguido para publicar los proyectos des
 
 En primer lugar, se accede a [Plesk](https://plesk.ieslossauces.es/) con la cuenta asignada por el instituto. Desde el apartado **Sitios web y dominios** se puede consultar el dominio principal y los diferentes proyectos publicados, así como acceder a la gestión de archivos, bases de datos, configuración de PHP y registros del servidor.
 
-Los datos que aparecen en el panel son los siguientes:
+En el panel se localiza el dominio `yolandarodmor.ieslossauces.es`, desde el que se gestionan los proyectos publicados. En la parte inferior se puede consultar el usuario asignado al alojamiento, la dirección IP del servidor y el directorio `httpdocs`, que es donde se encuentra el contenido del sitio web. Esta información permite identificar el alojamiento antes de transferir los archivos.
 
-| Parámetro | Valor |
-|---|---|
-| Dominio principal | `yolandarodmor.ieslossauces.es` |
-| Usuario del sistema | `yolandarodmor` |
-| Dirección IP del alojamiento | `194.164.175.137` |
-| Directorio web | `httpdocs` |
-
-![Panel principal de Plesk](../webroot/images/a.webp)
+![Panel principal de Plesk](../webroot/images/a.PNG)
 
 En el dominio principal se publica el índice principal de DAW, desde el que se puede acceder a los distintos proyectos de las asignaturas.
 
@@ -40,15 +33,15 @@ Desde el panel del proyecto se accede al apartado **PHP** para consultar la conf
 
 En el caso del Tema 5 se comprueba que se utiliza PHP **8.5.13** y que se ejecuta como **Aplicación FPM**.
 
-![Versión y modo de ejecución de PHP](../webroot/images/01.PNG)
+
 
 Entre los parámetros de configuración se observa que `display_errors` está desactivado y `log_errors` está activado. Por tanto, los errores de PHP no se muestran directamente en pantalla de forma predeterminada, pero quedan registrados según la configuración del servidor.
 
-![Configuración común de PHP](../webroot/images/02.webp)
+
 
 También se consulta la configuración de PHP-FPM, que gestiona los procesos encargados de ejecutar las peticiones PHP.
 
-![Configuración de PHP-FPM](../webroot/images/03.webp)
+
 
 ## 2. Conexión al servidor mediante SFTP
 
@@ -100,7 +93,7 @@ Como ejemplo se utiliza el proyecto `YRMDWESLoginLogoffTema5`. Se indica el nomb
 - Raíz del documento: `/httpdocs/YRMDWESLoginLogoffTema5`.
 - Dirección del proyecto: `https://YRMDWESLoginLogoffTema5.yolandarodmor.ieslossauces.es/`.
 
-![Formulario de creación del subdominio](../webroot/images/d.webp)
+![Formulario de creación del subdominio](../webroot/images/d.png)
 
 Se comprueba que la raíz del documento coincide con la carpeta a la que se han transferido los archivos. De esta forma, al acceder al subdominio se carga el contenido del proyecto correspondiente.
 
@@ -114,34 +107,27 @@ Como ejemplo se utiliza la base de datos del proyecto LoginLogoff del Tema 5. De
 
 Se indica el nombre de la base de datos, se selecciona el sitio web relacionado y se activa la opción de crear un usuario. Se establece una contraseña y se deja sin marcar la opción que concede acceso a todas las bases de datos de la suscripción.
 
-| Parámetro | Valor |
-|---|---|
-| Base de datos | `DBYRMDWESLoginLogoffTema5` |
-| Usuario | `userYRMDWESLoginLogoffTema5` |
-| Servidor | `localhost:3306` |
-| Gestor de bases de datos | MariaDB 12.3.3 |
-
-![Creación de la base de datos y del usuario en Plesk](../webroot/images/f.webp)
+![Creación de la base de datos y del usuario en Plesk](../webroot/images/f.png)
 
 ### 5.2. Importación del script de explotación
 
 Una vez creada la base de datos, se selecciona la opción **Importar volcado**.
 
-![Acceso a la opción Importar volcado](../webroot/images/h.webp)
+![Acceso a la opción Importar volcado](../webroot/images/h.png)
 
 Se selecciona la opción **Cargar un volcado desde el ordenador local** y se busca el fichero SQL preparado para el entorno de explotación.
 
-![Selección del origen del volcado](../webroot/images/g.webp)
+![Selección del origen del volcado](../webroot/images/g.png)
 
 En este caso se utiliza `CreaDBYRMDWESLoginLogoffTema5Explotacion.sql`. Al tratarse de la carga sobre una base de datos recién creada, se deja sin marcar la opción **Recrear la base de datos** y se pulsa **Importar volcado**. Si fuera necesario repetir una importación sobre una base de datos existente, se revisaría previamente su contenido para evitar perder información.
 
-![Selección del script de explotación](../webroot/images/i.webp)
+![Selección del script de explotación](../webroot/images/i.png)
 
 ### 5.3. Consulta de la base de datos mediante phpMyAdmin
 
 Una vez realizada la importación, se accede a **phpMyAdmin** desde el panel de la base de datos para consultar las tablas y comprobar los registros cargados. También se puede utilizar su pestaña SQL para ejecutar las consultas necesarias.
 
-![Acceso a phpMyAdmin desde Plesk](../webroot/images/e.webp)
+![Acceso a phpMyAdmin desde Plesk](../webroot/images/e.png)
 
 En el proyecto Tema 5 se sigue el mismo procedimiento utilizando la base de datos `DBYRMDWESProyectoTema5` y el fichero `creaCargaDBYRMDWESProyectoTema5Explotacion.sql`, que crea las tablas de usuarios y departamentos e inserta los datos iniciales.
 
@@ -243,15 +229,6 @@ Se utiliza HTTPS porque la autenticación HTTP básica no cifra por sí misma la
 ## 7. Comprobaciones finales
 
 Después de publicar un proyecto se realizan las comprobaciones necesarias para verificar que funciona en el entorno de explotación.
-
-| Comprobación | Resultado esperado |
-|---|---|
-| Acceso al dominio principal | Se muestra el índice principal. |
-| Acceso al subdominio | Se carga la página de inicio del proyecto correspondiente. |
-| Páginas de error | Se muestran las páginas personalizadas cuando corresponde. |
-| Conexión a la base de datos | Se pueden consultar los datos cargados. |
-| Ejercicios de autenticación HTTP | Se permite el acceso cuando las credenciales son correctas. Pendiente de verificar tras la corrección. |
-| LoginLogoff | Se puede iniciar y cerrar sesión correctamente. |
 
 En caso de que se produzca algún error, se consultan los registros disponibles en Plesk y se revisan las rutas, los archivos de configuración y las directivas del `.htaccess`, sin modificar los parámetros generales del servidor.
 

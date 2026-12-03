@@ -94,6 +94,15 @@
                 <div class="contenido-tema">
                     <span class="referencia-tema">UT4</span>
                     <h4>Control de versiones</h4>
+
+                    <a class="enlace-guia"
+                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/gu%C3%ADa_git-github.md"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consultar guía de Git y GitHub
+                        <span>↗</span>
+                    </a>
+
                 </div>
             </article>
 
