@@ -29,11 +29,13 @@
             </p>
             <div class="linea-decorativa"></div>
         </section>
+
         <section class="indice">
             <div class="titulo-indice">
                 <h3>Contenido de la asignatura</h3>
                 <span>01 — 05</span>
             </div>
+
             <article class="tema">
                 <span class="numero-tema">01</span>
                 <div class="contenido-tema">
@@ -45,6 +47,7 @@
                     </p>
                 </div>
             </article>
+
             <article class="tema tema-destacado">
                 <span class="numero-tema">02</span>
                 <div class="contenido-tema">
@@ -54,15 +57,26 @@
                         Implantación, configuración y administración
                         de servidores de aplicaciones.
                     </p>
+
                     <a class="enlace-guia"
-                       href="https://github.com/YolandaRMA/YRMDWESProyectoDWES/blob/master/doc/Guia_ServidorDesarollo_YRM.md"
+                       href=""
                        target="_blank"
                        rel="noopener noreferrer">
                         Consultar guía del servidor de desarrollo
                         <span>↗</span>
                     </a>
+
+                    <a class="enlace-guia"
+                       href=""
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Consultar guía del entorno de explotación
+                        <span>↗</span>
+                    </a>
+
                 </div>
             </article>
+
             <article class="tema">
                 <span class="numero-tema">03</span>
                 <div class="contenido-tema">
@@ -74,6 +88,7 @@
                     </p>
                 </div>
             </article>
+
             <article class="tema">
                 <span class="numero-tema">04</span>
                 <div class="contenido-tema">
@@ -81,6 +96,7 @@
                     <h4>Control de versiones</h4>
                 </div>
             </article>
+
             <article class="tema">
                 <span class="numero-tema">05</span>
                 <div class="contenido-tema">
@@ -90,37 +106,38 @@
             </article>
         </section>
     </main>
-<footer>
-    <div class="contenido-footer">
 
-        <div class="identidad-footer">
-            <span class="logo-footer">YR.</span>
-            <div class="nombre-footer">
-                <strong>Desarrollo de aplicaciones web</strong>
-                <span>Yolanda Rodríguez Moreno</span>
+    <footer>
+        <div class="contenido-footer">
+
+            <div class="identidad-footer">
+                <span class="logo-footer">YR.</span>
+                <div class="nombre-footer">
+                    <strong>Desarrollo de aplicaciones web</strong>
+                    <span>Yolanda Rodríguez Moreno</span>
+                </div>
             </div>
+
+            <div class="enlaces-footer">
+                <a href="https://github.com/YolandaRMA/YRMDAWProyectoDAW"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="github-footer">
+                    <img src="webroot/images/iconoGitHub.png" alt="Repositorio de GitHub">
+                </a>
+                <a href="../index.html" class="enlace-index">Home</a>
+            </div>
+
         </div>
 
-        <div class="enlaces-footer">
-            <a href="https://github.com/YolandaRMA/YRMDWESProyectoDWES"
-               target="_blank"
-               rel="noopener noreferrer"
-               class="github-footer">
-                <img src="webroot/images/iconoGitHub.png" alt="Repositorio de GitHub">
-            </a>
-            <a href="../index.html" class="enlace-index">Home</a>
+        <div class="actualizacion-footer">
+            <span>2026-27 · IES Los Sauces</span>
+            <span>Última actualización: 3 de Diciembre de 2026</span>
         </div>
 
-    </div>
-
-    <div class="actualizacion-footer">
-        <span>2026-27 · IES Los Sauces</span>
-        <span>Última actualización: 25 de Noviembre de 2026</span>
-    </div>
-
-    <div class="derechos-footer">
-        © Todos los derechos reservados
-    </div>
-</footer>
+        <div class="derechos-footer">
+            © Todos los derechos reservados
+        </div>
+    </footer>
 </body>
 </html>
