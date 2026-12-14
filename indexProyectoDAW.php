@@ -74,7 +74,7 @@
                         <span>↗</span>
                     </a>
                     <a class="enlace-guia"
-                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/Guía_Entorno_Explotación_YRM.md"
+                       href="https://github.com/YolandaRMA/YRMDAWProyectoDAW/blob/master/doc/W11ED_Cliente_de_desarrollo_YRM.docx"
                        target="_blank"
                        rel="noopener noreferrer">
                         Consultar guía entorno de desarrollo
