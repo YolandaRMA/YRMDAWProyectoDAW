@@ -1,2 +1,6 @@
 ErrorDocument 404 /error/404.html
 ErrorDocument 403 /error/403.html
+# Directiva para redireccion e errores
+DirectoryIndex indexProyectoDAW.php
+#Prohibe el acceso a listado del contenido,redirige a error 403 si si intenta acceder
+Options - Indexes
